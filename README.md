@@ -17,3 +17,7 @@ Gamme et tonique : ils recalent les notes chantées faux sur la gamme choisie.
 Octave : décalage de −3 à +3.
 Sensibilité du micro : à ajuster selon ton niveau d’entrée.
 Sortie MIDI : une sortie directe vers ta DAW est possible (Chrome ou Edge ; sous Windows, il faut loopMIDI).
+
+## Soutien
+
+☕ Soutenir le projet : https://ko-fi.com/nyxover
